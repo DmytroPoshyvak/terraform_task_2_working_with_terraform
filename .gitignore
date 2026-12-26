@@ -7,9 +7,6 @@
 *.tfstate.*
 *.tfstate.backup
 
-# Terraform plan files
-tfplan
-*.tfplan
 
 # Terraform variables (may contain secrets)
 *.tfvars
