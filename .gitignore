@@ -2,10 +2,7 @@
 .terraform/
 **/.terraform/*
 
-# Terraform state files
-*.tfstate
-*.tfstate.*
-*.tfstate.backup
+
 
 
 # Terraform variables (may contain secrets)
@@ -31,8 +28,5 @@ terraform-code.zip
 *.tfvars
 *.tfvars.json
 
-tfplan
-*.tfplan
 
-terraform-code.zip
 .DS_Store
