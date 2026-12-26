@@ -27,7 +27,7 @@ resource "azurerm_storage_blob" "example" {
 }
 
 data "archive_file" "example" {
-    type = "zip"
-    source_dir = path.module
-    output_path = "${path.module}/terraform-code.zip"
+  type        = "zip"
+  source_dir  = path.module
+  output_path = "${path.module}/terraform-code.zip"
 }
