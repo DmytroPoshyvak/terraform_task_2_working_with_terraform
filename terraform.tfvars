@@ -1,5 +1,5 @@
 blob_name            = "blob-name-is"
 container_name       = "container-name-is"
-storage_account_name = "dmposhyvakstorageaccount2"
+storage_account_name = "dmposhyvak2006account"
 location             = "West Europe"
 resource_group_name  = "mate-terrafor-2nd-task"
